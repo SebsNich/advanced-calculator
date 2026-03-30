@@ -1,0 +1,89 @@
+/* Se realiza la definición de variables CSS para el esquema y fuentes */
+:root {
+    --color-fondo: #011F26; /* Color de fondo principal */
+    --color-calculadora: #071526; /* Color de fondo para la calculadora */
+    --color-pantalla: #122640; /* Color de fondo para la pantalla */
+    --color-boton: #025E73; /* Color de fondo para los botones */
+    --color-boton-hover: #037A9B; /* Color de fondo para los botones al pasar el cursor */
+    --color-texto: white; /* Color del texto */
+    --fuente-principal: Verdana, Geneva, Tahoma, sans-serif; /* Fuente principal */
+}
+
+
+/* Estilos básicos para el cuerpo del documento */
+body {
+    font-family: var(--fuente-principal); /* Utiliza la fuente definida en las variables */
+    background-color: var(--color-fondo); /* Color de fondo oscuro */
+    display: flex; /* Se utuliza flexbox para centrar la calculadora*/
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    height: 100vh; /* Ocupa toda la altura de la ventana */
+    margin: 0; /* Elimina el margen por defecto */
+}
+
+/* Estilos para el contenedor de la calculadora */
+#calculator {
+    background-color: var(--color-calculadora);
+    padding: 20px; /* Espaciado interno */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para dar profundidad */
+    width: 300px; /* Ancho fijo para la calculadora */
+}
+
+/* Estilos para la pantalla de la calculadora */
+#display {
+    background-color: var(--color-pantalla); /* Color de fondo para la pantalla */
+    color: var(--color-texto); /* Color del texto */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 10px; /* Espaciado interno */
+    font-size: 2em; /* Tamaño de fuente */
+    height: 60px; /* Altura fija para la pantalla */
+    text-align: right; /* Alinea el texto a la derecha */
+    margin-bottom: 20px; /* Espacio debajo de la pantalla */
+    margin-top: 40px; /* Espacio encima de la pantalla */
+}
+
+/* Estilos para los botones de la calculadora */
+#buttons button{
+    background-color: var(--color-boton); /* Color de fondo para los botones */
+    color: var(--color-texto); /* Color del texto */
+    border: none; /* Sin borde */
+    border-radius: 5px; /* Bordes redondeados */
+    padding: 15px; /* Espaciado interno */
+    font-size: 1.2em; /* Tamaño de fuente */
+    margin: 5px; /* Espacio entre botones */
+    cursor: pointer; /* Cambia el cursor al pasar sobre los botones */
+    width: 60px; /* Ancho fijo para los botones */
+    height: 50px; /* Altura fija para los botones */
+}
+
+/* Estilos para los botones al pasar el cursor */
+#buttons button:hover {
+    background-color: var(--color-boton-hover); /* Color de fondo al pasar el cursor */
+}
+
+/* Mejora de la accesibilidad y la usabilidad */
+#buttons button:focus {
+    outline: none; /* Elimina el contorno por defecto al enfocar el botón */
+    box-shadow: 0 0 5px var(--color-boton-hover); /* Agrega una sombra para indicar el enfoque */
+}
+
+#display {
+    font-family:Verdana, Geneva, Tahoma, sans-serif; /* Fuente monoespaciada para la pantalla */
+    height: 50px; /* Ajusta la altura de la pantalla para que se vea mejor con la fuente monoespaciada */
+    line-height: 50px; /* Alinea verticalmente el texto en la pantalla */
+    overflow: hidden; /* Oculta el desbordamiento del texto en la pantalla */
+    white-space: nowrap; /* Evita que el texto se divida en varias líneas */;
+}
+
+img {
+    width: 40px; /* Ajusta el tamaño del logo */
+    height: auto; /* Mantiene la proporción del logo */
+}
+
+span {
+    color: var(--color-texto); /* Color del texto para el título */
+    font-size: 1.5em; /* Tamaño de fuente para el título */
+    font-weight: bold; /* Negrita para el título */
+}

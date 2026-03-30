@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora Científica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="min-h-screen bg-slate-900 flex flex-col text-white">
+
+    <header class="w-full bg-slate-800 border-b border-slate-700 p-4 shadow-md">
+        <div class="container mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 ">
+                    <img src="Minimalist Logo Featuring Bold 'S'.png" alt="logo-sebasSolutions" class="rounded-full border-2 border-emerald-500 shadow-lg hover:shadow-emerald-500 transition-shadow duration-300">
+                </div>
+                <span class="text-xl font-bold tracking-tight">Sebas Solutions</span>
+            </div>
+            <nav class="hidden md:block">
+                <span class="text-slate-400 text-sm italic italic">Calculadora v2.0</span>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center p-4">
+        <div class="w-full max-w-md bg-slate-800 rounded-2xl shadow-2xl p-5 border border-slate-700">
+            <h1 class="text-white text-2xl font-bold text-center mb-4 uppercase tracking-wider">Calculadora Científica</h1>
+
+            <div id="display" class="bg-slate-700 text-white text-right text-4xl rounded-xl px-4 py-5 mb-4 break-all min-h-[88px] flex items-center justify-end shadow-inner">
+                0
+            </div>
+
+            <div class="grid grid-cols-4 gap-3">
+                <button data-scientific="sin" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">sin</button>
+                <button data-scientific="cos" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">cos</button>
+                <button data-scientific="tan" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">tan</button>
+                <button data-scientific="π" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">π</button>
+
+                <button data-scientific="log" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">log</button>
+                <button data-scientific="ln" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">ln</button>
+                <button data-scientific="√" class="bg-purple-600 hover:bg-purple-500 transition-colors text-white p-4 rounded-xl font-semibold">√</button>
+                <button data-action="clear" class="bg-red-500 hover:bg-red-400 transition-colors text-white p-4 rounded-xl font-semibold text-xl">C</button>
+
+                <button data-number="7" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">7</button>
+                <button data-number="8" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">8</button>
+                <button data-number="9" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">9</button>
+                <button data-operator="/" class="bg-orange-500 hover:bg-orange-400 transition-colors text-white p-4 rounded-xl font-semibold">/</button>
+
+                <button data-number="4" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">4</button>
+                <button data-number="5" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">5</button>
+                <button data-number="6" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">6</button>
+                <button data-operator="*" class="bg-orange-500 hover:bg-orange-400 transition-colors text-white p-4 rounded-xl font-semibold">*</button>
+
+                <button data-number="1" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">1</button>
+                <button data-number="2" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">2</button>
+                <button data-number="3" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">3</button>
+                <button data-operator="-" class="bg-orange-500 hover:bg-orange-400 transition-colors text-white p-4 rounded-xl font-semibold">-</button>
+
+                <button data-number="0" class="col-span-2 bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">0</button>
+                <button data-action="decimal" class="bg-slate-600 hover:bg-slate-500 transition-colors text-white p-4 rounded-xl font-semibold">.</button>
+                <button data-operator="+" class="bg-orange-500 hover:bg-orange-400 transition-colors text-white p-4 rounded-xl font-semibold">+</button>
+
+                <button data-action="equals" class="col-span-4 bg-emerald-600 hover:bg-emerald-500 transition-colors text-white p-4 rounded-xl font-bold text-xl shadow-lg border-b-4 border-emerald-800 active:border-b-0 active:translate-y-1">=</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="w-full bg-slate-800 border-t border-slate-700 p-6 mt-auto">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="text-center md:text-left flex flex-col items-center md:items-start gap-1">
+                <p class="font-bold text-slate-200">Juan Sebastián Nicholls Rivas</p>
+                <p class="text-sm text-slate-400">Desarrollador de Software</p>
+            </div>
+            
+            <div class="flex gap-6">
+                <a href="https://github.com/SebsNich" class="text-slate-400 hover:text-emerald-500 transition-colors text-xl">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/juan-sebastian-nicholls-rivas-a2478a344" class="text-slate-400 hover:text-emerald-500 transition-colors text-xl">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://www.instagram.com/sebasnich14/" class="text-slate-400 hover:text-emerald-500 transition-colors text-xl">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+
+            <p class="text-xs text-slate-500">© 2026 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
